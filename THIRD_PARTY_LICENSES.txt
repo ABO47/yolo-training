@@ -1,0 +1,8 @@
+This application includes the following third-party libraries, frameworks, and open-source components:
+
+--------------------------------------------------
+
+YOLOv11s
+License: AGPL-3.0
+Original model by Ultralytics
+https://github.com/ultralytics/ultralytics
